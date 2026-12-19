@@ -22,6 +22,7 @@ The answer is yes. This repository contains the strategy, a playable game, and t
 - `GameOfSim.py` — the original playable game, built with Pygame
 - `sim.cpp` — a C++ version of the engine
 - `strategy.pdf` — the research write-up of the winning strategy
+- The_Game_of_Sim_ImperialMathsSchool_2024.pdf — the full group research report (M. Ali, W. Bayston, T. Morisaki-Waygood, C. Pham, March 2024)
 
 ## The web version
 
